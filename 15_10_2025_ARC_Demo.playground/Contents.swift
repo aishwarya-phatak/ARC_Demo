@@ -1,5 +1,5 @@
 import Cocoa
-
+//Automatic reference count -- objects count 0 -- means object is not in use -- they are supposed to be deleted
 class Student{
     var studentName : String
     var studentRollNumber : Int
